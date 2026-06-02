@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cartographers</title>
+        <link rel="stylesheet" href="src/styles.css">
+        <script type="text/javascript" src="src/scripts.js"></script>  
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+        <meta name="mobile-web-app-capable" content="yes">
+    </head>
+    <body>
+        <canvas id="screen" width="1920" height="1080" ></canvas>
+        <script>
+            start();
+            window.addEventListener('keydown', keyPressed);
+    
+            const canvasElem = document.querySelector("canvas");
+            canvasElem.addEventListener("mousedown", function (e) {
+                mouseClick(canvasElem, e);
+            }); 
+        </script>
+           
+    </body>
+</html>
